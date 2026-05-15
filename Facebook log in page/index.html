@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Facebook log in</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+  rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Left content-->
+   <div class="content">
+    <div class="overallcontainer">
+      <div class="flex-container">
+        <div class="leftdiv border-end">
+          <div class="left-content">
+            <div class="left-photo">
+              <img class="logo" src="data:image/png;base64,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">
+              <img class="img-fluid" src="image1.webp">
+              </div>
+              <h1>Explore<br>the things<span class="text-primary"><br>you love</span>.</h1>
+      </div>
+    </div>
+
+    <div class="rightdiv h-100">
+      <div class="right-content p-3">
+        <h3 class="mb-4">Log in to Facebook</h3>
+
+        <form>
+          <div class="form-floating mb-3 w-100">
+            
+  <input class="form-control form-control-lg" type="email" placeholder="Email address or phone number">
+  <label for="floatinginput">Email address or phone number</label>
+</div>
+<div class="form-floating w-100 mb-3">
+  <input type="password" class="form-control" placeholder="Password">
+  <label for="floatingpassword">Password</label>
+</div>
+
+       <div class="buttoncontainer">
+            <button class="btn btn-primary w-100 mb-3">Log in</button>
+          </div>
+
+          <div class="text-center mb-5">
+            <div class="forgot-button d-grid">
+              <button class="btn btn-outline-none">Forgotten Password</button>
+            </div>
+          </div>
+
+        <div class="create-button d-grid">
+          <button class="btn btn-outline-primary create-btn">Create new account</button>
+        </div>
+        </form>
+              <div class="meta">
+                <img src="data:image/png;base64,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">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+   
+
+  
+  <div class="footer border-top">
+    <div class="container mt-3">
+      <div class="row">
+        <div class="col md-12">
+          <ul class="first-tab d-flex flex-wrap">
+      <li><a href="">English (UK)</a></li>
+      <li><a href="">Hausa</a></li>
+      <li><a href="">French(france)</a></li>
+      <li><a href="">Portuguese (Brazil)</a></li>
+      <li><a href="">Spanish</a></li>
+      <li><a href="">Arabic</a></li>
+      <li><a href="">Indonesian</a></li>
+      <li><a href="">More languages...</a></li>
+      <li><a href="">Mesenger</a></li>
+      <li><a href="">Sign up</a></li>
+      <li><a href="">Login</a></li>
+      <li><a href="">Register</a></li>
+      <li><a href="">Facebook Lite</a></li>
+      <li><a href="">Video</li>
+      <li><a href="">Meta Pay</a></li>
+      <li><a href="">Meta Store</li>
+      <li><a href="">Meta Quest</a></li>
+      <li><a href="">Ray-Ban-Meta</a></li>
+      <li><a href="">Meta AI</a></li>
+      <li><a href="">Instagram</a></li>
+      <li><a href="">Threads</a></li>
+      <li><a href="">Privacy Policy</a></li>
+      <li><a href="">Private Center</a></li>
+      <li><a href="">With respect to</a></li>
+      <li><a href="">Creative Advertising</a></li>
+      <li><a href="">Create a Page</a></li>
+      <li><a href="">Builders</a></li>
+      <li><a href="">Activities</a></li>
+      <li><a href="">Advitising Choice</a></li>
+      <li><a href="">Cookies</a></li>
+      <li><a href="">Terms and Conditions</a></li>
+      <li><a href="">Help</a></li>
+      <li><a href="">Block Numbers & Unused Numbers</a></li>
+          </ul>
+             <footer class="meta-c">Meta &copy 2026</footer>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+      
+          
+          
+      
+          
+  
+
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" 
+     integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
